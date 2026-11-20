@@ -10,10 +10,10 @@ public class controllerMecanum{
 
     public controllerMecanum(HardwareMap hardwareMap){
 
-        spatedreapta = hardwareMap.get(DcMotor.class, "fatastanga");
-        fatadreapta = hardwareMap.get(DcMotor.class, "spatestanga");
-        spatestanga = hardwareMap.get(DcMotor.class, "fatadreapta");
-        fatastanga = hardwareMap.get(DcMotor.class, "spatedreapta");
+        spatedreapta = hardwareMap.get(DcMotor.class, "rightBack");
+        fatadreapta = hardwareMap.get(DcMotor.class, "rightFront");
+        spatestanga = hardwareMap.get(DcMotor.class, "leftBack");
+        fatastanga = hardwareMap.get(DcMotor.class, "leftFront");
 
         spatestanga.setDirection(DcMotorSimple.Direction.REVERSE);
         fatastanga.setDirection(DcMotorSimple.Direction.REVERSE);
