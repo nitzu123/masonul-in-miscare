@@ -3,10 +3,9 @@ package org.firstinspires.ftc.teamcode.controllers.Flywheel;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
-@TeleOp(name="niga")
-public class kVtuner extends OpMode {
+public class kVtuner{
     flywheel flywheel=new flywheel();
-    public static double kv=0.01;
+    public static double kv=0.0;
     public double ks=0.065440;
     public double goalrpm=1500;
 
@@ -38,6 +37,7 @@ public class kVtuner extends OpMode {
         telemetry.addData("kv","%.6f",kv);
         telemetry.addData("RPM",flywheel.getrpm());
         telemetry.addData("Ticks per second",flywheel.getTicks());
+
         telemetry.update();
     }
 }

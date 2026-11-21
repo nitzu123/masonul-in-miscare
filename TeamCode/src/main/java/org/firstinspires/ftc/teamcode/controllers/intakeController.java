@@ -16,11 +16,11 @@ public class intakeController {
     }
 
     public void putere(Gamepad gamepad1){
-        if(gamepad1.rightBumperWasPressed()){
-            intake.setPower(1);
-            transfer.setPower(1);
+        if(gamepad1.right_bumper || gamepad1.a){
+            intake.setPower(0.75);
+            transfer.setPower(0.75);
         }
-        else if(gamepad1.rightBumperWasReleased()){
+        else {
             intake.setPower(0);
             transfer.setPower(0);
         }

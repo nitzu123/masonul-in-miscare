@@ -2,8 +2,7 @@ package org.firstinspires.ftc.teamcode.controllers.Flywheel;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
-
-public class kStuner extends OpMode {
+public class kStuner{
     flywheel flywheel=new flywheel();
     public static double ks=0;
 
@@ -30,5 +29,7 @@ public class kStuner extends OpMode {
         telemetry.addData("ks","%.6f",ks);
         telemetry.addData("RPM",flywheel.getrpm());
         telemetry.addData("Ticks per second",flywheel.getTicks());
+        telemetry.addData("Encoder position", flywheel.getPosition());
+
     }
 }
